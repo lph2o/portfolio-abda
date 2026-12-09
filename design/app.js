@@ -400,17 +400,19 @@ function observeReveals() {
 
 const menuToggle = document.querySelector(".menu-toggle");
 const mobileMenu = document.querySelector("#mobile-menu");
-menuToggle.addEventListener("click", () => {
-  const expanded = menuToggle.getAttribute("aria-expanded") === "true";
-  menuToggle.setAttribute("aria-expanded", String(!expanded));
-  mobileMenu.hidden = expanded;
-  document.body.classList.toggle("menu-open", !expanded);
-});
-mobileMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
-  mobileMenu.hidden = true;
-  menuToggle.setAttribute("aria-expanded", "false");
-  document.body.classList.remove("menu-open");
-}));
+if (menuToggle && mobileMenu) {
+  menuToggle.addEventListener("click", () => {
+    const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!expanded));
+    mobileMenu.hidden = expanded;
+    document.body.classList.toggle("menu-open", !expanded);
+  });
+  mobileMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+    mobileMenu.hidden = true;
+    menuToggle.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("menu-open");
+  }));
+}
 document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => applyLanguage(button.dataset.lang)));
 document.querySelectorAll(".dialog-close").forEach((button) => button.addEventListener("click", () => button.closest("dialog").close()));
 document.querySelectorAll("dialog").forEach((dialog) => dialog.addEventListener("click", (event) => {
