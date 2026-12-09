@@ -422,25 +422,34 @@ if (menuToggle && mobileMenu) {
     document.body.classList.remove("menu-open");
   }));
 }
-document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => applyLanguage(button.dataset.lang)));
+document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => {
+  const nextLang = button.dataset.lang;
+  if (document.querySelector("[data-project-page]")) {
+    language = nextLang;
+    try { localStorage.setItem("abda-design-lang", nextLang); } catch {}
+    renderProjectPage(document.querySelector("[data-project-page]").dataset.projectPage);
+  } else {
+    applyLanguage(nextLang);
+  }
+}));
 document.querySelectorAll(".dialog-close").forEach((button) => button.addEventListener("click", () => button.closest("dialog").close()));
 document.querySelectorAll("dialog").forEach((dialog) => dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 }));
 document.querySelector("#year").textContent = new Date().getFullYear();
-if (document.querySelector("[data-project-page]")) {
-  renderProjectPage(document.querySelector("[data-project-page]").dataset.projectPage);
-} else {
-  applyLanguage(language);
-  observeReveals();
-}
-
 
 const projectPageCopy = {
   fr: { back: "← Tous les projets", copy: "Copier le lien", copied: "Lien copié ✓", share: "Partager sur LinkedIn ↗", prev: "Projet précédent", next: "Projet suivant", ctaTitle: "Un projet similaire en tête ?", ctaDesc: "Identité visuelle, packaging ou campagne — discutons de votre prochain projet.", ctaBtn: "Prendre contact →" },
   it: { back: "← Tutti i progetti", copy: "Copia link", copied: "Link copiato ✓", share: "Condividi su LinkedIn ↗", prev: "Progetto precedente", next: "Progetto successivo", ctaTitle: "Hai un progetto simile in mente?", ctaDesc: "Identità visiva, packaging o campagna — parliamo del tuo prossimo progetto.", ctaBtn: "Contattami →" },
   en: { back: "← All projects", copy: "Copy link", copied: "Link copied ✓", share: "Share on LinkedIn ↗", prev: "Previous project", next: "Next project", ctaTitle: "Have a similar project in mind?", ctaDesc: "Visual identity, packaging or campaign — let’s discuss your next project.", ctaBtn: "Get in touch →" }
 };
+
+if (document.querySelector("[data-project-page]")) {
+  renderProjectPage(document.querySelector("[data-project-page]").dataset.projectPage);
+} else {
+  applyLanguage(language);
+  observeReveals();
+}
 
 function renderProjectPage(id) {
   const container = document.querySelector("#project-page-content");
