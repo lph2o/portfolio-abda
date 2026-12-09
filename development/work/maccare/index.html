@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="it" data-lang="it" data-case="maccare">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <title>MacCare — manutenzione macOS nativa e verificabile | ABDA</title>
+    <meta name="description" content="Caso studio: MacCare, utility macOS open source in SwiftUI con nove moduli, motore di sicurezza a tre livelli e registro di audit SQLite locale." />
+    <meta name="author" content="Abdourahmane Thiam" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://portfolio-abda.vercel.app/development/work/maccare/" />
+    <link rel="alternate" hreflang="fr" href="https://portfolio-abda.vercel.app/development/work/maccare/?lang=fr" />
+    <link rel="alternate" hreflang="en" href="https://portfolio-abda.vercel.app/development/work/maccare/?lang=en" />
+    <link rel="alternate" hreflang="it" href="https://portfolio-abda.vercel.app/development/work/maccare/?lang=it" />
+    <link rel="alternate" hreflang="x-default" href="https://portfolio-abda.vercel.app/development/work/maccare/" />
+
+    <meta property="og:url" content="https://portfolio-abda.vercel.app/development/work/maccare/" />
+    <meta property="og:image" content="https://portfolio-abda.vercel.app/assets/og/abda-og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ABDA — graphic design and web/app development" />
+    <meta name="twitter:image" content="https://portfolio-abda.vercel.app/assets/og/abda-og.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ABDA — Abdourahmane Thiam" />
+    <meta property="og:title" content="MacCare — manutenzione macOS nativa e verificabile | ABDA" />
+    <meta property="og:description" content="Caso studio: MacCare, utility macOS open source in SwiftUI con nove moduli, motore di sicurezza a tre livelli e registro di audit SQLite locale." />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MacCare — manutenzione macOS nativa e verificabile | ABDA" />
+    <meta name="twitter:description" content="Caso studio: MacCare, utility macOS open source in SwiftUI con nove moduli, motore di sicurezza a tre livelli e registro di audit SQLite locale." />
+
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/site/base.css" />
+    <link rel="stylesheet" href="/assets/site/dev.css" />
+    <script src="/assets/site/copy-dev.js" defer></script>
+    <script src="/assets/site/copy-cases.js" defer></script>
+    <script src="/assets/site/abda.js?v=4" defer></script>
+  </head>
+
+  <body class="dev" id="top">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scroll-progress" data-progress aria-hidden="true"></div>
+    <a class="skip-link" href="#main" data-i18n="skip">Vai al contenuto</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="/" aria-label="ABDA — home">ABDA<span>.</span><small>dev</small></a>
+      <nav class="site-nav" aria-label="Navigazione principale" data-i18n-attr="aria-label:nav.aria">
+        <a href="/development/#work" data-i18n="nav.work">Progetti</a>
+        <a href="/development/#expertise" data-i18n="nav.expertise">Competenze</a>
+        <a href="/development/#about" data-i18n="nav.about">Profilo</a>
+        <a href="/development/#contact" data-i18n="nav.contact">Contatto</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Lingua" data-i18n-attr="aria-label:nav.lang">
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      </div>
+      <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu" data-i18n-attr="aria-label:nav.menu">
+        <i aria-hidden="true"></i><i aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-menu data-open="false">
+      <a href="/development/#work" data-d="0" data-i18n="nav.work">Progetti</a>
+      <a href="/development/#expertise" data-d="50" data-i18n="nav.expertise">Competenze</a>
+      <a href="/development/#about" data-d="100" data-i18n="nav.about">Profilo</a>
+      <a href="/development/#contact" data-d="150" data-i18n="nav.contact">Contatto</a>
+      <a href="/" data-d="200" data-i18n="nav.universes">Universi</a>
+      <div class="mobile-lang">
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="case-hero shell" aria-labelledby="case-title">
+        <a class="case-back" href="/development/#work">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg>
+          <span data-i18n="nav.work">Progetti</span>
+        </a>
+        <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="cases.maccare.kicker">Caso studio 02 · App macOS nativa</span></p>
+        <h1 id="case-title" data-i18n="cases.maccare.title">MacCare —<br /><em>manutenzione verificabile.</em></h1>
+        <p class="case-lede" data-i18n="cases.maccare.lede">Un’app macOS nativa open source: analisi dello spazio, pulizia, duplicati, telemetria e postura di sicurezza — progettata per spiegare ogni file prima di spostarlo.</p>
+        <div class="project-tags case-stack">
+          <span>Swift</span><span>SwiftUI</span><span>AppKit</span><span>SQLite</span>
+        </div>
+        <div class="case-meta">
+          <div><small data-i18n="cases.maccare.roleLabel">Ruolo</small><strong data-i18n="cases.maccare.role">Design di prodotto e sviluppo</strong></div>
+          <div><small data-i18n="cases.maccare.periodLabel">Periodo</small><strong data-i18n="cases.maccare.period">2026</strong></div>
+          <div><small data-i18n="cases.maccare.statusLabel">Stato</small><strong data-i18n="cases.maccare.status">Open source · v1.0.0</strong></div>
+          <div><small data-i18n="cases.maccare.sourceLabel">Fonte</small><strong data-i18n="cases.maccare.source">Pubblica · MIT</strong></div>
+        </div>
+        <p class="case-live">
+          <a class="btn btn--ghost" href="https://github.com/lph2o/MacCare" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="cases.maccare.live">Vedi il repository</span>
+            <span class="btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6M9 6h9v9" /></svg>
+            </span>
+          </a>
+        </p>
+      </section>
+
+      <div class="case-body shell">
+        <section class="case-block">
+          <h2><span>01</span><span data-i18n="cases.maccare.challengeTitle">Il problema della fiducia</span></h2>
+          <div><p data-i18n="cases.maccare.challenge">I cleaner per Mac chiedono un accesso ampio al disco e poi agiscono con regole opache. Eliminare la cache sbagliata può cancellare lavoro; toccare i file dentro una .app firmata ne rompe la firma. Un’utility che rimuove file deve giustificare ognuno prima del clic.</p></div>
+        </section>
+
+        <section class="case-block">
+          <h2><span>02</span><span data-i18n="cases.maccare.approachTitle">Una pipeline, non un pulsante elimina</span></h2>
+          <div><p data-i18n="cases.maccare.approach">Ogni azione segue un solo percorso: scansione, analisi, classificazione, conferma, azione, audit. Nessuna vista SwiftUI tocca il file system. Un motore a tre livelli classifica ogni elemento come sicuro, condizionale o protetto, e l’interfaccia non può saltare la conferma.</p></div>
+        </section>
+
+        <section class="case-block">
+          <h2><span>03</span><span data-i18n="cases.maccare.featuresTitle">Nove moduli, un solo modello</span></h2>
+          <div class="studio-formats">
+            <article><span>01</span><h3 data-i18n="cases.maccare.f1">Smart Care</h3><p data-i18n="cases.maccare.f1t">Punteggio di salute e dashboard a quattro pilastri.</p></article>
+            <article><span>02</span><h3 data-i18n="cases.maccare.f2">System Junk</h3><p data-i18n="cases.maccare.f2t">Cache, log e artefatti di sviluppo, ripristinabili da SQLite.</p></article>
+            <article><span>03</span><h3 data-i18n="cases.maccare.f3">Storage Analyzer</h3><p data-i18n="cases.maccare.f3t">Space Lens su APFS, spazio realmente allocato.</p></article>
+            <article><span>04</span><h3 data-i18n="cases.maccare.f4">App Manager</h3><p data-i18n="cases.maccare.f4t">App installate e residui orfani in ~/Library.</p></article>
+            <article><span>05</span><h3 data-i18n="cases.maccare.f5">Duplicate Finder</h3><p data-i18n="cases.maccare.f5t">Dimensione, hash parziale poi SHA-256 completo, un originale conservato.</p></article>
+            <article><span>06</span><h3 data-i18n="cases.maccare.f6">Performance</h3><p data-i18n="cases.maccare.f6t">Telemetria CPU e memoria Mach con Swift Charts.</p></article>
+            <article><span>07</span><h3 data-i18n="cases.maccare.f7">Startup Manager</h3><p data-i18n="cases.maccare.f7t">Audit dei LaunchAgents, disattivazione reversibile.</p></article>
+            <article><span>08</span><h3 data-i18n="cases.maccare.f8">Maintenance</h3><p data-i18n="cases.maccare.f8t">Attività DNS, QuickLook e APFS registrate.</p></article>
+            <article><span>09</span><h3 data-i18n="cases.maccare.f9">Protection</h3><p data-i18n="cases.maccare.f9t">SIP, Gatekeeper, FileVault, firme e quarantena.</p></article>
+          </div>
+        </section>
+
+        <section class="case-block">
+          <h2><span>04</span><span data-i18n="cases.maccare.architectureTitle">Architettura</span></h2>
+          <div class="case-diagram" role="img" aria-label="Schema dell’architettura: scansione e analisi, motore di sicurezza, conferma, Cestino e audit">
+            <div class="diagram-node"><b>01</b><span data-i18n="cases.maccare.a1">Scansione e analisi</span><span data-i18n="cases.maccare.a1v">Actor asincroni · APFS</span></div>
+            <div class="diagram-arrow" aria-hidden="true"><i></i><span>↓</span></div>
+            <div class="diagram-node"><b>02</b><span data-i18n="cases.maccare.a2">Motore di sicurezza</span><span data-i18n="cases.maccare.a2v">.safe / .conditional / .protected</span></div>
+            <div class="diagram-arrow" aria-hidden="true"><i></i><span>↓</span></div>
+            <div class="diagram-node"><b>03</b><span data-i18n="cases.maccare.a3">Conferma</span><span data-i18n="cases.maccare.a3v">Ogni file rivisto</span></div>
+            <div class="diagram-arrow" aria-hidden="true"><i></i><span>↓</span></div>
+            <div class="diagram-node"><b>04</b><span data-i18n="cases.maccare.a4">Cestino + audit</span><span data-i18n="cases.maccare.a4v">SQLite WAL · ripristino</span></div>
+            <p class="diagram-caption">Architecture illustration · not a product screenshot</p>
+          </div>
+        </section>
+
+        <section class="case-block">
+          <h2><span>05</span><span data-i18n="cases.maccare.decisionsTitle">Decisioni di progetto</span></h2>
+          <div class="case-decisions">
+            <article><h3 data-i18n="cases.maccare.d1">Nessun helper root</h3><p data-i18n="cases.maccare.d1t">MacCare funziona con i privilegi dell’utente. Nessun helper XPC privilegiato, quindi nessuna superficie di escalation locale — e le cache e i residui utili restano coperti.</p></article>
+            <article><h3 data-i18n="cases.maccare.d2">Non aprire mai un bundle firmato</h3><p data-i18n="cases.maccare.d2t">Nessun file dentro una .app installata viene modificato: rimuovere localizzazioni o slice binarie rompe la firma del codice su macOS moderno.</p></article>
+            <article><h3 data-i18n="cases.maccare.d3">Prima il cestino, poi la prova</h3><p data-i18n="cases.maccare.d3t">La pulizia sposta gli elementi nel cestino macOS e registra percorso originale, percorso nel cestino e dimensione. Il registro locale rende il ripristino reale, non teorico.</p></article>
+          </div>
+        </section>
+
+        <section class="case-block">
+          <h2><span>06</span><span data-i18n="cases.maccare.roleTitle">Il mio ruolo</span></h2>
+          <div><p data-i18n="cases.maccare.roleText">Design di prodotto e sviluppo: il modello di sicurezza, i nove moduli, il design system SwiftUI, il livello di audit SQLite, gli script di packaging e l’interfaccia in sei lingue.</p></div>
+        </section>
+
+        <section class="case-block">
+          <h2><span>07</span><span data-i18n="cases.maccare.stateTitle">Stato reale</span></h2>
+          <div>
+            <div class="case-state">
+              <p data-i18n="cases.maccare.state">La v1.0.0 è pubblicata su GitHub come binario universale (Intel e Apple Silicon, macOS 14+) con licenza MIT, 31 test unitari e di integrazione e un’interfaccia in sei lingue. L’app è distribuita fuori dal Mac App Store: macOS può mostrare una richiesta Gatekeeper al primo avvio.</p>
+              <p class="case-limits-title" data-i18n="cases.maccare.limitsTitle">Cosa questo progetto non pretende</p>
+              <ul class="case-limits">
+                <li data-i18n="cases.maccare.l1">Nessuna affermazione sullo spazio liberato o sul numero di utenti.</li>
+                <li data-i18n="cases.maccare.l2">Il modulo Protection verifica la postura di sicurezza; non è un antivirus.</li>
+                <li data-i18n="cases.maccare.l3">La build non è presentata come notarizzata né distribuita sull’App Store.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="shell">
+        <div class="case-cta">
+          <div>
+            <h2 data-i18n="cases.maccare.ctaTitle">Uno strumento macOS da costruire?</h2>
+            <p data-i18n="cases.maccare.ctaText">Raccontami i vincoli di sistema e ciò che l’app non deve mai toccare.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn--light" href="mailto:thiamabda@gmail.com" data-email>
+              <span data-i18n="cases.maccare.ctaButton">Iniziamo a parlarne</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="footer-mark" href="/" aria-label="ABDA — home">ABDA<span>.</span></a>
+        <nav class="footer-nav" aria-label="Navigazione principale" data-i18n-attr="aria-label:nav.aria">
+          <a href="/" data-i18n="footer.universes">Torna agli universi</a>
+          <a href="/design/" data-i18n="footer.design">Graphic design</a>
+          <a href="/development/#contact" data-i18n="nav.contact">Contatto</a>
+          <a href="https://github.com/lph2o" data-github rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Abdourahmane Thiam</span>
+        <span data-i18n="footer.line">Web, mobile, IA e automazione.</span>
+        <a href="#top" data-i18n="footer.top">Torna su</a>
+      </div>
+    </footer>
+  </body>
+</html>

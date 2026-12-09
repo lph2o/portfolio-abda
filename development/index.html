@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="it" data-lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <title>Sviluppo web e mobile — ABDA | Abdourahmane Thiam</title>
+    <meta name="description" content="Sviluppo full-stack web e mobile, prodotti potenziati dall’IA e sistemi di automazione. Caso studio Hikma: prodotto di apprendimento, amministrazione e studio video di Abdourahmane Thiam." />
+    <meta name="author" content="Abdourahmane Thiam" />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://portfolio-abda.vercel.app/development/" />
+    <link rel="alternate" hreflang="fr" href="https://portfolio-abda.vercel.app/development/?lang=fr" />
+    <link rel="alternate" hreflang="en" href="https://portfolio-abda.vercel.app/development/?lang=en" />
+    <link rel="alternate" hreflang="it" href="https://portfolio-abda.vercel.app/development/?lang=it" />
+    <link rel="alternate" hreflang="x-default" href="https://portfolio-abda.vercel.app/development/" />
+
+    <meta property="og:url" content="https://portfolio-abda.vercel.app/development/" />
+    <meta property="og:image" content="https://portfolio-abda.vercel.app/assets/og/abda-og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ABDA — graphic design and web/app development" />
+    <meta name="twitter:image" content="https://portfolio-abda.vercel.app/assets/og/abda-og.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ABDA — Abdourahmane Thiam" />
+    <meta property="og:title" content="Sviluppo web e mobile — ABDA | Abdourahmane Thiam" />
+    <meta property="og:description" content="Sviluppo full-stack web e mobile, prodotti potenziati dall’IA e sistemi di automazione. Caso studio Hikma: prodotto di apprendimento, amministrazione e studio video di Abdourahmane Thiam." />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sviluppo web e mobile — ABDA | Abdourahmane Thiam" />
+    <meta name="twitter:description" content="Sviluppo full-stack web e mobile, prodotti potenziati dall’IA e sistemi di automazione. Caso studio Hikma: prodotto di apprendimento, amministrazione e studio video di Abdourahmane Thiam." />
+
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/site/base.css?v=3" />
+    <link rel="stylesheet" href="/assets/site/dev.css?v=3" />
+    <script src="/assets/site/copy-dev.js" defer></script>
+    <script src="/assets/site/copy-cases.js" defer></script>
+    <script src="/assets/site/abda.js?v=4" defer></script>
+  </head>
+
+  <body class="dev" id="top">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scroll-progress" data-progress aria-hidden="true"></div>
+    <a class="skip-link" href="#main" data-i18n="skip">Vai al contenuto</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="/" aria-label="ABDA — home">ABDA<span>.</span><small>dev</small></a>
+      <nav class="site-nav" aria-label="Navigazione principale" data-i18n-attr="aria-label:nav.aria">
+        <a href="#work" data-nav-link data-i18n="nav.work">Progetti</a>
+        <a href="#expertise" data-nav-link data-i18n="nav.expertise">Competenze</a>
+        <a href="#process" data-nav-link data-i18n="nav.process">Metodo</a>
+        <a href="#about" data-nav-link data-i18n="nav.about">Profilo</a>
+        <a href="#contact" data-nav-link data-i18n="nav.contact">Contatto</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Lingua" data-i18n-attr="aria-label:nav.lang">
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      </div>
+      <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu" data-i18n-attr="aria-label:nav.menu">
+        <i aria-hidden="true"></i><i aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-menu data-open="false">
+      <a href="#work" data-d="0" data-i18n="nav.work">Progetti</a>
+      <a href="#expertise" data-d="50" data-i18n="nav.expertise">Competenze</a>
+      <a href="#process" data-d="100" data-i18n="nav.process">Metodo</a>
+      <a href="#about" data-d="150" data-i18n="nav.about">Profilo</a>
+      <a href="#contact" data-d="200" data-i18n="nav.contact">Contatto</a>
+      <a href="/" data-d="250" data-i18n="nav.universes">Universi</a>
+      <div class="mobile-lang">
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="dev-hero shell" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Web & App Development</span></p>
+            <h1 id="hero-title">
+              <span class="line-mask"><span data-i18n="hero.l1">Non mi limito a progettare</span></span>
+              <span class="line-mask"><span class="quiet" style="--d: 90ms" data-i18n="hero.l2">esperienze digitali.</span></span>
+              <span class="line-mask"><span class="signal" style="--d: 180ms" data-i18n="hero.l3">Le costruisco.</span></span>
+            </h1>
+            <p class="hero-sub">
+              <span data-i18n="hero.subA">Sviluppatore full-stack</span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="hero.subB">Sviluppatore mobile</span>
+              <span class="sep" aria-hidden="true"></span>
+              <span data-i18n="hero.subC">IA e automazione</span>
+            </p>
+            <p class="hero-lede" data-i18n="hero.lede">Progetto e sviluppo prodotti digitali completi: l’interfaccia, i dati che la sostengono, l’automazione che li collega e il deployment che li mette nelle mani delle persone.</p>
+            <div class="hero-actions">
+              <a class="btn btn--solid" href="#work" data-magnetic>
+                <span data-i18n="hero.ctaWork">Vedi i progetti</span>
+                <span class="btn-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6M9 6h9v9" /></svg>
+                </span>
+              </a>
+              <a class="btn btn--ghost" href="#contact">
+                <span data-i18n="hero.ctaContact">Lavoriamo insieme</span>
+                <span class="btn-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-side">
+            <div class="mascot-stage">
+              <span class="mascot-chip mascot-chip--a" aria-hidden="true">{ }</span>
+              <span class="mascot-chip mascot-chip--b" aria-hidden="true">&lt;/&gt;</span>
+              <div class="mascot" data-mascot aria-hidden="true">
+                <span class="mascot-bubble" data-i18n="mascot.bubble">Cerchi uno sviluppatore?</span>
+                <svg viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="mHoodie" x1="58" y1="98" x2="142" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff7d57" />
+      <stop offset=".55" stop-color="#f05a36" />
+      <stop offset="1" stop-color="#cf4823" />
+    </linearGradient>
+    <linearGradient id="mHood" x1="60" y1="20" x2="146" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e8623c" />
+      <stop offset=".5" stop-color="#c9441f" />
+      <stop offset="1" stop-color="#a03415" />
+    </linearGradient>
+    <linearGradient id="mVisor" x1="66" y1="40" x2="138" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22262d" />
+      <stop offset=".55" stop-color="#12151a" />
+      <stop offset="1" stop-color="#05070a" />
+    </linearGradient>
+    <linearGradient id="mShoe" x1="58" y1="166" x2="94" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbf8f2" />
+      <stop offset="1" stop-color="#d8d2c8" />
+    </linearGradient>
+    <filter id="mSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" />
+    </filter>
+    <filter id="mGlowFilter" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="4.5" />
+    </filter>
+  </defs>
+
+  <ellipse cx="100" cy="187" rx="44" ry="6" fill="#000" opacity=".42" filter="url(#mSoft)" />
+
+  <g class="mascot-body">
+    <rect x="76" y="132" width="20" height="40" rx="10" fill="#3a3d44" />
+    <rect x="104" y="132" width="20" height="40" rx="10" fill="#3a3d44" />
+
+    <g class="mascot-shoe">
+      <rect x="58" y="165" width="36" height="18" rx="9" fill="url(#mShoe)" stroke="#cfc9c0" stroke-width=".8" />
+      <rect x="58" y="177" width="36" height="6" rx="3" fill="#c9c4bc" />
+      <path d="M72 170h10M72 174h10" stroke="#b7b2aa" stroke-width="1.3" stroke-linecap="round" />
+    </g>
+    <g transform="translate(200 0) scale(-1 1)">
+      <g class="mascot-shoe">
+        <rect x="58" y="165" width="36" height="18" rx="9" fill="url(#mShoe)" stroke="#cfc9c0" stroke-width=".8" />
+        <rect x="58" y="177" width="36" height="6" rx="3" fill="#c9c4bc" />
+        <path d="M72 170h10M72 174h10" stroke="#b7b2aa" stroke-width="1.3" stroke-linecap="round" />
+      </g>
+    </g>
+
+    <rect x="62" y="98" width="76" height="56" rx="26" fill="url(#mHoodie)" />
+    <path d="M84 139h32" stroke="#a8381a" stroke-width="1.6" opacity=".45" stroke-linecap="round" />
+
+    <g class="mascot-arm mascot-arm--left">
+      <rect x="50" y="112" width="18" height="46" rx="9" fill="url(#mHood)" />
+      <rect x="46.5" y="144.5" width="25" height="15" rx="7.5" fill="#f0eee7" />
+    </g>
+    <g transform="translate(200 0) scale(-1 1)">
+      <g class="mascot-arm mascot-arm--right">
+        <rect x="50" y="112" width="18" height="46" rx="9" fill="url(#mHood)" />
+        <rect x="46.5" y="144.5" width="25" height="15" rx="7.5" fill="#f0eee7" />
+        <rect x="53.5" y="146.5" width="12" height="17" rx="3" fill="#151613" stroke="#3a3d44" stroke-width=".8" />
+        <rect x="56" y="149.5" width="7" height="10" rx="1.5" fill="#ff9a83" opacity=".6" />
+      </g>
+    </g>
+
+    <path class="mascot-hood" d="M100 18c32 0 55 18 55 44 0 27-22 46-55 46S45 89 45 62c0-26 23-44 55-44Z" fill="url(#mHood)" />
+    <path d="M100 23c28 0 48 15 50 38" stroke="#ffb39c" stroke-width="2" opacity=".45" stroke-linecap="round" fill="none" />
+    <ellipse cx="100" cy="64" rx="41" ry="39" fill="#822b12" opacity=".5" />
+
+    <path d="M100 124l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2Z" fill="#f0eee7" opacity=".95" />
+
+    <rect class="mascot-visor" x="61" y="39" width="78" height="58" rx="27" fill="url(#mVisor)" stroke="#0d0f13" stroke-width="1" />
+    <ellipse cx="80" cy="52" rx="19" ry="11" fill="#fff" opacity=".07" transform="rotate(-20 80 52)" />
+
+    <g class="mascot-screen-glow" filter="url(#mGlowFilter)" fill="#ff6a4d" opacity=".8">
+      <rect x="82" y="58" width="10" height="22" rx="5" />
+      <rect x="109" y="58" width="10" height="22" rx="5" />
+    </g>
+    <g class="mascot-eye">
+      <rect x="82" y="58" width="10" height="22" rx="5" fill="#ff9a83" />
+      <rect x="82" y="58" width="10" height="8" rx="4" fill="#ffd2c6" opacity=".45" />
+    </g>
+    <g class="mascot-eye">
+      <rect x="109" y="58" width="10" height="22" rx="5" fill="#ff9a83" />
+      <rect x="109" y="58" width="10" height="8" rx="4" fill="#ffd2c6" opacity=".45" />
+    </g>
+    <rect class="mascot-lid" x="80.5" y="56.5" width="13" height="25" rx="6" fill="#0a0d11" />
+    <rect class="mascot-lid" x="107.5" y="56.5" width="13" height="25" rx="6" fill="#0a0d11" />
+  </g>
+</svg>
+              </div>
+            </div>
+            <p class="mascot-hint" data-i18n="hero.mascotHint">Cliccami, reagisco.</p>
+            <ul class="system-map">
+              <li><b>01</b><span data-i18n="map.a">Interfaccia prodotto</span><span data-i18n="map.aVal">React / Next.js</span></li>
+              <li><b>02</b><span data-i18n="map.b">Logica applicativa</span><span data-i18n="map.bVal">Node / Fastify</span></li>
+              <li><b>03</b><span data-i18n="map.c">Dati e automazione</span><span data-i18n="map.cVal">Postgres / Convex / n8n</span></li>
+              <li><b>04</b><span data-i18n="map.d">Deployment</span><span data-i18n="map.dVal">Git / cloud</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-baseline">
+          <span data-i18n="hero.baseline">Orientato al design. Guidato dai sistemi.</span>
+          <a href="#work"><span data-i18n="hero.baselineLink">Guarda il lavoro più da vicino</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>
+          </a>
+        </div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track"><span data-i18n="ticker">React, Next.js, TypeScript, Node.js, Supabase, PostgreSQL, Convex, Flutter, Dart, n8n, Remotion, Fastify, Tailwind CSS, API di IA</span></div>
+        <div class="ticker-track"><span data-i18n="ticker">React, Next.js, TypeScript, Node.js, Supabase, PostgreSQL, Convex, Flutter, Dart, n8n, Remotion, Fastify, Tailwind CSS, API di IA</span></div>
+      </div>
+
+      <section class="dev-projects shell" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="projects.eyebrow">01 / Progetti selezionati</span></p>
+            <h2 id="work-title" data-i18n="projects.title">Tre realizzazioni,<br />documentate con onestà.</h2>
+          </div>
+          <p class="section-aside" data-i18n="projects.aside">Tre realizzazioni reali, pubbliche o private. Ogni caso studio indica cosa è stato verificato, cosa no e cosa il progetto non pretende di essere.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-row reveal">
+            <span class="project-index">01</span>
+            <div class="project-main">
+              <span class="status status--live" data-i18n="projects.statusLive">Sito online</span>
+              <h3>Hikma</h3>
+              <span class="project-kind" data-i18n="projects.p1kind">Prodotto didattico · Next.js / Supabase</span>
+              <p data-i18n="projects.p1desc">Un prodotto di apprendimento che collega forme arabe del Corano, significati validati in francese, contesto e audio a un percorso strutturato di lezioni e ripasso.</p>
+              <div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Tailwind CSS</span></div>
+            </div>
+            <div class="project-side">
+              <div class="diagram" data-caption="Architecture sketch · not a screenshot">
+                <div class="diagram-node"><b>01</b><span data-i18n="cases.hikma.a1">Dati parole e contesto</span><span data-i18n="cases.hikma.a1v">Schema Supabase</span></div>
+                <div class="diagram-flow" aria-hidden="true"><i></i><span>↓</span></div>
+                <div class="diagram-node"><b>02</b><span data-i18n="cases.hikma.a2">Esperienza di lezione</span><span data-i18n="cases.hikma.a2v">Next.js · azioni server</span></div>
+                <div class="diagram-flow" aria-hidden="true"><i></i><span>↓</span></div>
+                <div class="diagram-node"><b>03</b><span data-i18n="cases.hikma.a3">Progresso salvato</span><span data-i18n="cases.hikma.a3v">Sessioni per utente</span></div>
+              </div>
+              <a class="project-open" href="/development/work/hikma/">
+                <span data-i18n="projects.read">Leggi il caso studio</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-row reveal">
+            <span class="project-index">02</span>
+            <div class="project-main">
+              <span class="status status--live" data-i18n="projects.statusOpen">Open source</span>
+              <h3>MacCare</h3>
+              <span class="project-kind" data-i18n="projects.p2kind">App macOS nativa · SwiftUI</span>
+              <p data-i18n="projects.p2desc">Un’utility macOS open source: nove moduli, motore di sicurezza a tre livelli, registro SQLite e binario universale.</p>
+              <div class="project-tags"><span>Swift</span><span>SwiftUI</span><span>AppKit</span><span>SQLite</span></div>
+            </div>
+            <div class="project-side">
+              <div class="diagram" data-caption="Architecture sketch · not a screenshot">
+                <div class="diagram-node"><b>01</b><span data-i18n="cases.maccare.a1">Scansione e analisi</span><span data-i18n="cases.maccare.a1v">Actor asincroni · APFS</span></div>
+                <div class="diagram-flow" aria-hidden="true"><i></i><span>↓</span></div>
+                <div class="diagram-node"><b>02</b><span data-i18n="cases.maccare.a2">Motore di sicurezza</span><span data-i18n="cases.maccare.a2v">.safe / .conditional / .protected</span></div>
+                <div class="diagram-flow" aria-hidden="true"><i></i><span>↓</span></div>
+                <div class="diagram-node"><b>03</b><span data-i18n="cases.maccare.a4">Cestino + audit</span><span data-i18n="cases.maccare.a4v">SQLite WAL · ripristino</span></div>
+              </div>
+              <a class="project-open" href="/development/work/maccare/">
+                <span data-i18n="projects.read">Leggi il caso studio</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-row reveal">
+            <span class="project-index">03</span>
+            <div class="project-main">
+              <span class="status status--live" data-i18n="projects.statusLive">Sito online</span>
+              <h3>Senegal Investment Consulting</h3>
+              <span class="project-kind" data-i18n="projects.p3kind">Piattaforma immobiliare · React / Vercel</span>
+              <p data-i18n="projects.p3desc">Una piattaforma bilingue per 54 lotti a Sébikhotane: planimetria numerata, quattro pacchetti e route prerenderizzate.</p>
+              <div class="project-tags"><span>React</span><span>Vercel</span><span>Supabase</span><span>Prerender</span></div>
+            </div>
+            <div class="project-side">
+              <div class="diagram" data-caption="Architecture sketch · not a screenshot">
+                <div class="diagram-node"><b>01</b><span data-i18n="cases.sic.a1">Route React</span><span data-i18n="cases.sic.a1v">/fr · /en · /fr/plan</span></div>
+                <div class="diagram-flow" aria-hidden="true"><i></i><span>↓</span></div>
+                <div class="diagram-node"><b>02</b><span data-i18n="cases.sic.a2">Prerender al build</span><span data-i18n="cases.sic.a2v">Metadati per URL</span></div>
+                <div class="diagram-flow" aria-hidden="true"><i></i><span>↓</span></div>
+                <div class="diagram-node"><b>03</b><span data-i18n="cases.sic.a3">Distribuzione statica</span><span data-i18n="cases.sic.a3v">Vercel · CDN</span></div>
+              </div>
+              <a class="project-open" href="/development/work/senegal-invest-consulting/">
+                <span data-i18n="projects.read">Leggi il caso studio</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-foot">
+          <p data-i18n="projects.foot">MacCare è open source con licenza MIT; gli altri repository restano privati. I casi studio descrivono architettura e implementazione, non risultati di prodotto.</p>
+          <a class="arrow-link" href="https://github.com/lph2o" data-github rel="noopener noreferrer" target="_blank">
+            <span data-i18n="projects.github">Altri esperimenti su GitHub</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="expertise shell" id="expertise" aria-labelledby="expertise-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="expertise.eyebrow">02 / Competenze</span></p>
+            <h2 id="expertise-title" data-i18n="expertise.title">Strumenti scelti<br />per il problema.</h2>
+          </div>
+          <p class="section-aside" data-i18n="expertise.aside">Solo due livelli: gli stack usati nei progetti qui sopra e le tecnologie che sto imparando. Nessuna percentuale.</p>
+        </div>
+
+        <div class="expertise-legend">
+          <span><i aria-hidden="true"></i><span data-i18n="expertise.legendCore">Usato nei progetti</span></span>
+          <span><i aria-hidden="true"></i><span data-i18n="expertise.legendLearning">In apprendimento</span></span>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <span class="num">01</span>
+            <h3 data-i18n="expertise.g0name">Frontend</h3>
+            <p data-i18n="expertise.g0desc">Interfacce, design system e flussi di prodotto.</p>
+            <ul>
+              <li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>Tailwind CSS</li><li>HTML5</li><li>CSS3</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="num">02</span>
+            <h3 data-i18n="expertise.g1name">Backend</h3>
+            <p data-i18n="expertise.g1desc">API, validazione e logica lato server.</p>
+            <ul>
+              <li>Node.js</li><li>Fastify</li><li>REST APIs</li><li>Zod</li>
+              <li class="learning">PHP<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+              <li class="learning">Django<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="num">03</span>
+            <h3 data-i18n="expertise.g2name">Sviluppo mobile</h3>
+            <p data-i18n="expertise.g2desc">Applicazioni multipiattaforma.</p>
+            <ul>
+              <li>Flutter</li><li>Dart</li>
+              <li class="learning">React Native<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="num">04</span>
+            <h3 data-i18n="expertise.g3name">Database</h3>
+            <p data-i18n="expertise.g3desc">Persistenza, modellazione e query.</p>
+            <ul>
+              <li>PostgreSQL</li><li>Supabase</li><li>Convex</li>
+              <li class="learning">MongoDB<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="num">05</span>
+            <h3 data-i18n="expertise.g4name">CMS e e-commerce</h3>
+            <p data-i18n="expertise.g4desc">Siti editoriali e negozi online.</p>
+            <ul>
+              <li>WordPress</li><li>WooCommerce</li><li>Elementor</li><li>Divi</li>
+              <li class="learning">Shopify<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="num">06</span>
+            <h3 data-i18n="expertise.g5name">IA e automazione</h3>
+            <p data-i18n="expertise.g5desc">Workflow connessi e API di IA.</p>
+            <ul>
+              <li>n8n</li><li>OpenRouter</li><li>AI APIs</li>
+              <li class="learning">AI agents<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="num">07</span>
+            <h3 data-i18n="expertise.g6name">DevOps e infrastruttura</h3>
+            <p data-i18n="expertise.g6desc">Versioning, container e deployment.</p>
+            <ul>
+              <li>Git</li><li>GitHub</li>
+              <li class="learning">Docker<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+              <li class="learning">Coolify<span class="sr-only"> — <span data-i18n="expertise.learningTag">in apprendimento</span></span></li>
+            </ul>
+          </article>
+        </div>
+        <p class="skill-note" data-i18n="expertise.note">I livelli riflettono le prove dei casi studio, non una certificazione formale.</p>
+      </section>
+
+      <section class="build shell" id="build" aria-labelledby="build-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="build.eyebrow">03 / Cosa costruisco</span></p>
+            <h2 id="build-title" data-i18n="build.title">Quattro famiglie<br />di prodotti digitali.</h2>
+          </div>
+          <p class="section-aside" data-i18n="build.aside">Ogni progetto parte dalla stessa domanda: come si riconosce un risultato utile?</p>
+        </div>
+
+        <div class="build-grid">
+          <article class="build-card reveal">
+            <span class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+                <rect x="3" y="4" width="18" height="16" rx="3" /><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01M9 13l2 2-2 2M14 17h3" />
+              </svg>
+            </span>
+            <h3 data-i18n="build.c1">Applicazioni web</h3>
+            <p data-i18n="build.c1desc">Interfacce prodotto basate su dati reali: dashboard, piattaforme di apprendimento, aree autenticate e le API necessarie.</p>
+            <ul><li data-i18n="build.c1tags">Next.js · React · Supabase</li></ul>
+          </article>
+
+          <article class="build-card reveal">
+            <span class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+                <rect x="7" y="2.5" width="10" height="19" rx="3" /><path d="M10.5 5.5h3M11 18.5h2" /><path d="M3 9v6M21 9v6" />
+              </svg>
+            </span>
+            <h3 data-i18n="build.c2">Applicazioni mobile</h3>
+            <p data-i18n="build.c2desc">App multipiattaforma con Flutter, dalla prima schermata alla pubblicazione, attorno a un design system coerente.</p>
+            <ul><li data-i18n="build.c2tags">Flutter · Dart · REST</li></ul>
+          </article>
+
+          <article class="build-card reveal">
+            <span class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+                <path d="M12 3v4M12 17v4M4.9 7.5l3 1.7M16.1 14.8l3 1.7M4.9 16.5l3-1.7M16.1 9.2l3-1.7" />
+                <circle cx="12" cy="12" r="3.2" />
+              </svg>
+            </span>
+            <h3 data-i18n="build.c3">Prodotti con IA</h3>
+            <p data-i18n="build.c3desc">L’IA dove serve davvero: produzione assistita, generazione strutturata e interfacce che tengono l’umano al comando.</p>
+            <ul><li data-i18n="build.c3tags">API di IA · OpenRouter · agenti</li></ul>
+          </article>
+
+          <article class="build-card reveal">
+            <span class="build-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+                <rect x="2.5" y="4" width="6" height="5" rx="1.5" /><rect x="15.5" y="15" width="6" height="5" rx="1.5" />
+                <path d="M8.5 6.5h4a3.5 3.5 0 0 1 3.5 3.5v1M15.5 17.5h-4A3.5 3.5 0 0 1 8 14v-1" />
+                <path d="M13 9.5 15.5 11 18 9.5M11 14.5 8.5 13 6 14.5" />
+              </svg>
+            </span>
+            <h3 data-i18n="build.c4">Sistemi di automazione</h3>
+            <p data-i18n="build.c4desc">Workflow che collegano strumenti, validano dati ed eliminano il lavoro ripetitivo — con stati visibili ed errori recuperabili.</p>
+            <ul><li data-i18n="build.c4tags">n8n · webhook · code</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="process shell" id="process" aria-labelledby="process-title">
+        <div class="process-grid">
+          <div class="process-intro">
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="process.eyebrow">04 / Metodo</span></p>
+            <h2 id="process-title" data-i18n="process.title">Dalla prima domanda<br />all’ultimo deploy.</h2>
+            <p data-i18n="process.aside">Un ciclo breve, non una cascata. Ogni fase produce qualcosa che puoi guardare e mettere in discussione.</p>
+          </div>
+
+          <div class="steps">
+            <details class="step" open>
+              <summary>
+                <span class="step-index">01</span>
+                <h3 data-i18n="process.s1">Discovery & Strategy</h3>
+                <span class="step-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="step-body">
+                <p data-i18n="process.s1body">Chiarire il problema, le persone e il risultato che vale la pena misurare prima di scegliere uno stack.</p>
+                <ul><li>Brief</li><li>Scope</li><li>Risks</li></ul>
+              </div>
+            </details>
+            <details class="step">
+              <summary>
+                <span class="step-index">02</span>
+                <h3 data-i18n="process.s2">UX/UI & Architecture</h3>
+                <span class="step-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="step-body">
+                <p data-i18n="process.s2body">Mappare il flusso, progettare l’interfaccia e decidere come dati, API e servizi si incastrano.</p>
+                <ul><li>Flows</li><li>Design system</li><li>Data model</li></ul>
+              </div>
+            </details>
+            <details class="step">
+              <summary>
+                <span class="step-index">03</span>
+                <h3 data-i18n="process.s3">Development</h3>
+                <span class="step-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="step-body">
+                <p data-i18n="process.s3body">Costruire in incrementi piccoli e verificabili. Tipi, validazione e stati espliciti fin dall’inizio.</p>
+                <ul><li>Next.js</li><li>TypeScript</li><li>Tests</li></ul>
+              </div>
+            </details>
+            <details class="step">
+              <summary>
+                <span class="step-index">04</span>
+                <h3 data-i18n="process.s4">Testing & Optimization</h3>
+                <span class="step-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="step-body">
+                <p data-i18n="process.s4body">Verificare l’esperienza reale su più dispositivi, correggere accessibilità e prestazioni, testare i casi limite.</p>
+                <ul><li>Accessibility</li><li>Performance</li><li>QA</li></ul>
+              </div>
+            </details>
+            <details class="step">
+              <summary>
+                <span class="step-index">05</span>
+                <h3 data-i18n="process.s5">Deployment & Maintenance</h3>
+                <span class="step-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="step-body">
+                <p data-i18n="process.s5body">Rilasciare con un processo ripetibile, monitorare ciò che conta e continuare a migliorare il prodotto dopo il lancio.</p>
+                <ul><li>CI</li><li>Hosting</li><li>Monitoring</li></ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="about shell" id="about" aria-labelledby="about-title">
+        <div class="about-grid">
+          <div class="portrait-art reveal">
+            <div class="portrait-frame">
+              <div class="portrait-grid" aria-hidden="true"></div>
+              <div class="portrait-disc" aria-hidden="true"></div>
+              <img src="/design/assets/portrait.webp" alt="Abdourahmane Thiam" width="1039" height="1348" loading="lazy" decoding="async" />
+              <span class="portrait-label portrait-label--top" aria-hidden="true">A. THIAM<br />VISUAL DESIGN</span>
+              <span class="portrait-label portrait-label--side" aria-hidden="true">CREATIVITY / 2026</span>
+              <span class="portrait-index" aria-hidden="true">05</span>
+              <span class="portrait-star" aria-hidden="true">✳</span>
+            </div>
+            <div class="portrait-caption"><span>Abdourahmane Thiam — ABDA</span><span>45° 27′ N / 9° 11′ E</span></div>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="about.eyebrow">05 / Profilo</span></p>
+            <h2 id="about-title" data-i18n="about.title">Un designer che<br />ha imparato a costruire.</h2>
+            <p data-i18n="about.p1">Ho iniziato con l’identità visiva: sistemi di marca, packaging e campagne. Quel lavoro mi ha insegnato a pensare per sistemi — gerarchia, ritmo e come un’idea sopravvive al contatto con la realtà.</p>
+            <p data-i18n="about.p2">Poi è arrivato lo sviluppo, perché volevo che ciò che progettavo funzionasse davvero. Oggi costruisco prodotti full-stack con React, Next.js, TypeScript e Supabase, app mobile con Flutter e automazioni con n8n e API di IA.</p>
+            <p data-i18n="about.p3">Il vantaggio è la continuità: <strong>chi modella l’esperienza scrive anche il codice che la sostiene.</strong> Meno dettagli persi, decisioni più rapide e un prodotto che si comporta come appare.</p>
+            <div class="about-facts">
+              <div><small data-i18n="about.f1">Percorso</small><strong data-i18n="about.f1v">Graphic design</strong></div>
+              <div><small data-i18n="about.f2">Focus</small><strong data-i18n="about.f2v">Ingegneria di prodotto</strong></div>
+              <div><small data-i18n="about.f3">Stack</small><strong data-i18n="about.f3v">Web · Mobile · IA</strong></div>
+              <div><small data-i18n="about.f4">Base</small><strong data-i18n="about.f4v">Italia · Da remoto</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow dev-eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="contact.eyebrow">06 / Contatto</span></p>
+            <h2 id="contact-title" data-i18n="contact.title">Costruiamo<br /><em>qualcosa di chiaro.</em></h2>
+            <p class="contact-lede" data-i18n="contact.lede">Un prodotto da lanciare, un workflow da automatizzare o un’interfaccia che deve suonare giusta. Raccontami su cosa stai lavorando.</p>
+
+            <div class="contact-links">
+              <a href="mailto:thiamabda@gmail.com" data-email>
+                <small data-i18n="contact.email">Email</small><span data-email-text>thiamabda@gmail.com</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
+              </a>
+              <a href="https://github.com/lph2o" data-github rel="noopener noreferrer" target="_blank">
+                <small data-i18n="contact.github">GitHub</small><span>github.com/lph2o</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
+              </a>
+              <div>
+                <small data-i18n="contact.based">Base</small><span data-i18n="contact.location">Italia · Disponibile da remoto</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" data-contact-form novalidate>
+            <label class="field"><span data-i18n="contact.formName">Il tuo nome</span><input type="text" name="name" autocomplete="name" required placeholder="Ada Lovelace" /></label>
+            <label class="field"><span data-i18n="contact.formEmail">La tua email</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com" /></label>
+            <label class="field"><span data-i18n="contact.formMessage">Cosa stai costruendo?</span><textarea name="message" rows="4" required placeholder="A product, a workflow, an interface…"></textarea></label>
+            <div class="form-foot">
+              <p class="form-note" data-i18n="contact.formNote">Apre il tuo client di posta. Nulla viene salvato su questo sito.</p>
+              <button class="btn btn--light" type="submit">
+                <span data-i18n="contact.formSend">Invia il messaggio</span>
+                <span class="btn-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                </span>
+              </button>
+            </div>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="footer-mark" href="/" aria-label="ABDA — home">ABDA<span>.</span></a>
+        <nav class="footer-nav" aria-label="Navigazione principale" data-i18n-attr="aria-label:nav.aria">
+          <a href="/" data-i18n="footer.universes">Torna agli universi</a>
+          <a href="/design/" data-i18n="footer.design">Graphic design</a>
+          <a href="#contact" data-i18n="nav.contact">Contatto</a>
+          <a href="https://github.com/lph2o" data-github rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Abdourahmane Thiam</span>
+        <span data-i18n="footer.line">Web, mobile, IA e automazione.</span>
+        <a href="#top" data-i18n="footer.top">Torna su</a>
+      </div>
+    </footer>
+  </body>
+</html>

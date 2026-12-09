@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#151613" />
+    <meta name="description" content="Portfolio di Abdourahmane Thiam, graphic designer tra identità visive, packaging e campagne. Basato in Italia." />
+    <meta property="og:title" content="Abdourahmane Thiam — Graphic Designer" />
+    <meta property="og:description" content="Identità visive, packaging e campagne. Portfolio trilingue di Abdourahmane Thiam." />
+    <meta property="og:type" content="website" />
+    <title>Abdourahmane Thiam — Graphic Designer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=24" />
+    <script src="assets/catalog.js" defer></script>
+    <script src="app.js?v=10" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Vai al contenuto</a>
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Abdourahmane Thiam — torna alle due universi">ABDA<span>.</span><small>design</small></a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#work" data-i18n="navWork">Progetti</a>
+        <a href="#contents" data-i18n="contentsLabel">Sommario</a>
+        <a href="#archive" data-i18n="navArchive">Archivio</a>
+        <a href="#about" data-i18n="navAbout">Profilo</a>
+        <a class="nav-contact" href="#contact" data-i18n="navContact">Contatto <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="it" aria-pressed="true">IT</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span><span class="sr-only" data-i18n="menu">Apri il menu</span></button>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span><span data-i18n="heroEyebrow">Graphic designer indipendente · Italia</span></p>
+          <h1 id="hero-title"><span data-i18n="heroTitleA">Progetto</span><br /><em data-i18n="heroTitleB">identità</em><br /><span data-i18n="heroTitleC">che si fanno</span><br /><span class="outlined" data-i18n="heroTitleD">ricordare.</span></h1>
+          <div class="hero-bottom">
+            <p data-i18n="heroIntro">Identità visive, packaging e campagne costruite per dare alle idee una presenza chiara, concreta e riconoscibile.</p>
+            <a class="round-link" href="#work" aria-label="Explore selected work"><span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-index"><span>01 / 13</span><span class="index-rule"></span><span data-i18n="heroScroll">Scorri per esplorare</span></div>
+        </div>
+        <div class="hero-art" aria-label="Portrait of Abdourahmane Thiam">
+          <div class="hero-disc"></div>
+          <div class="hero-art-frame"><div class="hero-art-grid"></div>
+            <img src="assets/portrait.webp?v=25" alt="" fetchpriority="high" />
+            <span class="art-label art-label-top">A. THIAM<br />VISUAL DESIGN</span>
+            <span class="art-label art-label-side">CREATIVITY / 2026</span>
+            <span class="art-index">01</span>
+            <span class="art-star" aria-hidden="true">✳</span>
+          </div>
+          <div class="hero-art-caption"><span data-i18n="portraitCaption">Abdourahmane Thiam — graphic designer</span><span>45° 27′ N / 9° 11′ E</span></div>
+        </div>
+        <div class="hero-marquee" aria-hidden="true"><div>IDENTITÀ · CULTURA VISIVA · PACKAGING · CAMPAGNE · </div><div>IDENTITÀ · CULTURA VISIVA · PACKAGING · CAMPAGNE · </div></div>
+      </section>
+
+      <section class="work-section section-shell" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span>01</span> / <span data-i18n="selectedEyebrow">Selezione</span></p><h2 id="work-title" data-i18n="workTitle">Progetti in<br /><em>evidenza.</em></h2></div>
+          <p class="section-note" data-i18n="workNote">Tredici storie visive, tra sistemi di marca, prodotto e comunicazione.</p>
+        </div>
+        <div class="contents" id="contents" aria-label="Sommaire"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </section>
+
+      <section class="archive-section" id="archive" aria-labelledby="archive-title">
+        <div class="section-shell">
+          <div class="section-heading archive-heading">
+            <div><p class="eyebrow"><span>02</span> / <span data-i18n="archiveEyebrow">Archivio visivo</span></p><h2 id="archive-title" data-i18n="archiveTitle">Altre forme<br /><em>di ricerca.</em></h2></div>
+            <p class="section-note" data-i18n="archiveNote">Un archivio di identità, campagne e immagini di prodotto realizzate per settori diversi.</p>
+          </div>
+          <div class="archive-controls">
+            <div class="filter-list" id="filter-list" role="group" aria-label="Filter projects"></div>
+            <p class="archive-count"><span id="archive-count">0</span> <span data-i18n="archiveCount">visivi</span></p>
+          </div>
+          <div class="archive-grid" id="archive-grid" aria-live="polite"></div>
+          <p class="archive-empty" id="archive-empty" hidden data-i18n="empty">Nessun visivo in questa categoria.</p>
+        </div>
+      </section>
+
+      <section class="about-section section-shell" id="about" aria-labelledby="about-title">
+        <div class="about-stamp" aria-hidden="true"><span>AT</span><span>VISUAL DESIGN · ITALIA</span><span>✳</span></div>
+        <div class="about-copy"><p class="eyebrow"><span>03</span> / <span data-i18n="aboutEyebrow">Profilo</span></p><h2 id="about-title" data-i18n="aboutTitle">Design con<br /><em>intenzione.</em></h2><p class="about-lead" data-i18n="aboutLead">Lavoro con immagini, forme e parole per costruire sistemi visivi chiari e distintivi.</p><p class="about-body" data-i18n="aboutBody">Il portfolio raccoglie progetti di identità, packaging e comunicazione: un percorso tra costruzione del marchio, applicazioni concrete e immagini pensate per farsi notare senza perdere coerenza.</p><div class="skill-list"><span>Visual identity</span><span>Packaging</span><span>Art direction</span><span>Campaign design</span></div></div>
+        <div class="about-side"><div class="about-rule"></div><p class="mono-label" data-i18n="approachLabel">IL MIO APPROCCIO</p><div class="approach-steps"><div><span>01</span><p data-i18n="approachOne">Osservare il contesto</p></div><div><span>02</span><p data-i18n="approachTwo">Definire una direzione</p></div><div><span>03</span><p data-i18n="approachThree">Dare forma al sistema</p></div></div><div class="location-card"><span class="location-mark">◎</span><div><small data-i18n="basedIn">BASE</small><strong data-i18n="location">Italia · Disponibile per progetti in presenza e da remoto</strong></div></div></div>
+      </section>
+
+      <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow"><span>04</span> / <span data-i18n="contactEyebrow">Parliamone</span></p>
+        <div class="contact-row"><h2 id="contact-title" data-i18n="contactTitle">Hai un progetto<br /><em>in mente?</em></h2><span class="contact-link"><span data-i18n="contactCta">Disponibile per collaborazioni</span><span aria-hidden="true">↗</span></span></div>
+        <div class="contact-meta"><span data-i18n="contactLocation">Italia · Disponibile per nuove collaborazioni</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark" href="#top">ABDA<span>.</span></a><p data-i18n="footerLine">Identità visive con una presenza tutta loro.</p><span>© <span id="year"></span> Abdourahmane Thiam</span><a href="#top" class="back-top" data-i18n="backTop">Torna su ↑</a></footer>
+
+    <div class="mobile-menu" id="mobile-menu" hidden><a href="#work" data-i18n="navWork">Progetti</a><a href="#contents" data-i18n="contentsLabel">Sommario</a><a href="#archive" data-i18n="navArchive">Archivio</a><a href="#about" data-i18n="navAbout">Profilo</a><a href="#contact" data-i18n="navContact">Contatto ↗</a></div>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="Close">×</button><div id="dialog-content"></div></dialog>
+    <dialog class="image-dialog" id="image-dialog" aria-label="Artwork preview"><button class="dialog-close" type="button" aria-label="Close">×</button><img id="image-dialog-img" alt="" /><p id="image-dialog-caption"></p></dialog>
+    <noscript><p class="noscript">Questo portfolio ha bisogno di JavaScript per caricare le gallerie e cambiare lingua.</p></noscript>
+    <!-- ABDA portal bridge: discreet link back to the shared home page. -->
+    <script src="abda-bridge.js?v=2" defer></script>
+  </body>
+</html>
