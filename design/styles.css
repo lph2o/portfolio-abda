@@ -324,7 +324,7 @@ dialog:not([open]) { display: none; }
 .contents-group a:hover, .contents-group a:focus-visible { color: var(--orange); }
 .contents-group a:hover .contents-number, .contents-group a:hover .contents-count { color: var(--orange); }
 a.project-open { text-decoration: none; color: inherit; }
-.project-page-main { max-width: 1120px; margin: 0 auto; padding: clamp(28px, 4vw, 56px) clamp(18px, 4vw, 48px) 96px; }
+.project-page-main { max-width: 1120px; margin: 0 auto; padding: clamp(104px, 10vw, 128px) clamp(18px, 4vw, 48px) 96px; }
 .project-page-topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 32px; padding-bottom: 18px; border-bottom: 1px solid rgba(21,22,19,.12); }
 .project-back-link { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); text-decoration: none; font-family: var(--mono); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; transition: color .2s ease; }
 .project-back-link:hover, .project-back-link:focus-visible { color: var(--orange); }
