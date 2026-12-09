@@ -16,20 +16,27 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=25" />
+    <link rel="stylesheet" href="styles.css?v=26" />
     <script src="assets/catalog.js" defer></script>
-    <script src="app.js?v=11" defer></script>
+    <script src="app.js?v=12" defer></script>
   </head>
   <body>
     <header class="site-header">
       <a class="wordmark" href="/design/" aria-label="Abdourahmane Thiam — Design">ABDA<span>.</span><small>design</small></a>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Langue">
+          <button type="button" data-lang="it" aria-pressed="false">IT</button>
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
     </header>
     <main id="main" class="project-page-main" data-project-page="tedungal">
       <div class="project-page-topbar">
         <a class="project-back-link" href="/design/">← Tous les projets</a>
         <div class="project-share-actions">
           <button type="button" class="project-share-btn" data-copy-link>Copier le lien</button>
-          <a class="project-share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fportfolio-abda.vercel.app%2Fdesign%2Fprojects%2Ftedungal%2F" target="_blank" rel="noopener noreferrer">Partager sur LinkedIn ↗</a>
+          <a class="project-share-btn" data-share-linkedin href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fportfolio-abda.vercel.app%2Fdesign%2Fprojects%2Ftedungal%2F" target="_blank" rel="noopener noreferrer">Partager sur LinkedIn ↗</a>
         </div>
       </div>
       <div id="project-page-content"></div>

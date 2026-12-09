@@ -331,3 +331,17 @@ a.project-open { text-decoration: none; color: inherit; }
 .project-share-actions { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .project-share-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 1px solid rgba(21,22,19,.2); border-radius: 999px; background: transparent; color: var(--ink); font-family: var(--mono); font-size: 12px; text-decoration: none; cursor: pointer; transition: border-color .2s ease, background .2s ease, color .2s ease; }
 .project-share-btn:hover, .project-share-btn:focus-visible { border-color: var(--orange); background: var(--orange); color: var(--paper); }
+
+/* Project page prev/next navigation & contextual CTA */
+.project-cta { margin-top: 56px; padding: 32px; border: 1px solid rgba(21,22,19,.14); border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: rgba(21,22,19,.025); }
+.project-cta h2 { margin: 0 0 6px; font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; }
+.project-cta p { margin: 0; color: var(--muted); font-size: 15px; }
+.project-cta-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; background: var(--ink); color: var(--paper); text-decoration: none; font-family: var(--mono); font-size: 13px; transition: background .2s ease; }
+.project-cta-btn:hover, .project-cta-btn:focus-visible { background: var(--orange); }
+.project-prev-next { margin-top: 40px; padding-top: 28px; border-top: 1px solid rgba(21,22,19,.12); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.project-prev-next a { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border: 1px solid rgba(21,22,19,.12); border-radius: 12px; text-decoration: none; color: var(--ink); transition: border-color .2s ease, color .2s ease; }
+.project-prev-next a:hover, .project-prev-next a:focus-visible { border-color: var(--orange); color: var(--orange); }
+.project-prev-next a.next { text-align: right; align-items: flex-end; }
+.project-prev-next span { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.project-prev-next strong { font-size: 16px; font-weight: 600; }
+@media (max-width: 640px) { .project-prev-next { grid-template-columns: 1fr; } }

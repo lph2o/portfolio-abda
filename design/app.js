@@ -371,7 +371,16 @@ function applyLanguage(nextLanguage) {
     const value = currentCopy()[node.dataset.i18n];
     if (typeof value === "string") node.innerHTML = value;
   });
-  document.querySelectorAll("[data-lang]").forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.lang === language)));
+  document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => {
+  const nextLang = button.dataset.lang;
+  if (document.querySelector("[data-project-page]")) {
+    language = nextLang;
+    try { localStorage.setItem("abda-design-lang", nextLang); } catch {}
+    renderProjectPage(document.querySelector("[data-project-page]").dataset.projectPage);
+  } else {
+    applyLanguage(nextLang);
+  }
+}));
   document.querySelectorAll(".main-nav a").forEach((link, index) => link.setAttribute("aria-label", [currentCopy().navWork, currentCopy().contentsLabel, currentCopy().navArchive, currentCopy().navAbout, currentCopy().navContact][index] || ""));
   document.querySelector(".main-nav").setAttribute("aria-label", language === "it" ? "Navigazione principale" : language === "fr" ? "Navigation principale" : "Primary navigation");
   document.querySelector(".language-switch").setAttribute("aria-label", language === "it" ? "Lingua" : language === "fr" ? "Langue" : "Language");
@@ -426,12 +435,32 @@ if (document.querySelector("[data-project-page]")) {
   observeReveals();
 }
 
+
+const projectPageCopy = {
+  fr: { back: "← Tous les projets", copy: "Copier le lien", copied: "Lien copié ✓", share: "Partager sur LinkedIn ↗", prev: "Projet précédent", next: "Projet suivant", ctaTitle: "Un projet similaire en tête ?", ctaDesc: "Identité visuelle, packaging ou campagne — discutons de votre prochain projet.", ctaBtn: "Prendre contact →" },
+  it: { back: "← Tutti i progetti", copy: "Copia link", copied: "Link copiato ✓", share: "Condividi su LinkedIn ↗", prev: "Progetto precedente", next: "Progetto successivo", ctaTitle: "Hai un progetto simile in mente?", ctaDesc: "Identità visiva, packaging o campagna — parliamo del tuo prossimo progetto.", ctaBtn: "Contattami →" },
+  en: { back: "← All projects", copy: "Copy link", copied: "Link copied ✓", share: "Share on LinkedIn ↗", prev: "Previous project", next: "Next project", ctaTitle: "Have a similar project in mind?", ctaDesc: "Visual identity, packaging or campaign — let’s discuss your next project.", ctaBtn: "Get in touch →" }
+};
+
 function renderProjectPage(id) {
   const container = document.querySelector("#project-page-content");
   if (!container) return;
-  const project = projects.find((entry) => entry.id === id);
+  const projectIndex = projects.findIndex((entry) => entry.id === id);
+  const project = projects[projectIndex];
   if (!project) return;
+  const prevProject = projects[(projectIndex - 1 + projects.length) % projects.length];
+  const nextProject = projects[(projectIndex + 1) % projects.length];
   const t = currentCopy();
+  const pt = projectPageCopy[language] || projectPageCopy.fr;
+  document.documentElement.lang = language;
+  document.querySelectorAll("[data-lang]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.lang === language)));
+  const backLink = document.querySelector(".project-back-link");
+  if (backLink) backLink.textContent = pt.back;
+  const copyBtn = document.querySelector("[data-copy-link]");
+  if (copyBtn) copyBtn.textContent = pt.copy;
+  const shareLink = document.querySelector("[data-share-linkedin]");
+  if (shareLink) shareLink.textContent = pt.share;
+
   const assets = projectAssets(project);
   const facts = [project.kind[language], project.explore[language], `${assets.length} ${t.projectImages.toLowerCase()}`];
   const images = assets.map((source, index) => {
@@ -446,15 +475,43 @@ function renderProjectPage(id) {
     }
     return `<button type="button" aria-label="${escapeHTML(caption)}" aria-describedby="case-description-${index}" data-lightbox="${escapeHTML(file)}" data-caption="${escapeHTML(caption)}"><img src="${escapeHTML(file)}" alt="" loading="lazy" /><span class="sr-only" id="case-description-${index}" lang="fr">${escapeHTML(detail)}</span></button>`;
   }).join("");
-  container.innerHTML = `<header class="dialog-header"><p class="eyebrow"><span>${String(projects.indexOf(project) + 1).padStart(2, "0")}</span> / ${escapeHTML(project.kind[language])}</p><h1 id="dialog-title">${escapeHTML(project.title[language].split(" — ")[0])}<br /><em>${escapeHTML(project.title[language].includes(" — ") ? project.title[language].split(" — ")[1] : project.explore[language].split(" · ")[0])}</em></h1><p class="dialog-summary">${escapeHTML(project.detail[language])}</p></header><div class="dialog-facts">${facts.map((fact, index) => `<div><span>${escapeHTML(t.caseFacts[index])}</span><strong>${escapeHTML(fact)}</strong></div>`).join("")}</div><div class="dialog-gallery" aria-label="${escapeHTML(t.projectImages)}">${images}</div>${project.note ? `<p class="dialog-footnote">${escapeHTML(t.independentNote)}</p>` : ""}`;
+
+  container.innerHTML = `
+    <header class="dialog-header">
+      <p class="eyebrow"><span>${String(projectIndex + 1).padStart(2, "0")}</span> / ${escapeHTML(project.kind[language])}</p>
+      <h1 id="dialog-title">${escapeHTML(project.title[language].split(" — ")[0])}<br /><em>${escapeHTML(project.title[language].includes(" — ") ? project.title[language].split(" — ")[1] : project.explore[language].split(" · ")[0])}</em></h1>
+      <p class="dialog-summary">${escapeHTML(project.detail[language])}</p>
+    </header>
+    <div class="dialog-facts">${facts.map((fact, index) => `<div><span>${escapeHTML(t.caseFacts[index])}</span><strong>${escapeHTML(fact)}</strong></div>`).join("")}</div>
+    <div class="dialog-gallery" aria-label="${escapeHTML(t.projectImages)}">${images}</div>
+    ${project.note ? `<p class="dialog-footnote">${escapeHTML(t.independentNote)}</p>` : ""}
+    <section class="project-cta">
+      <div>
+        <h2>${escapeHTML(pt.ctaTitle)}</h2>
+        <p>${escapeHTML(pt.ctaDesc)}</p>
+      </div>
+      <a class="project-cta-btn" href="/design/#contact">${escapeHTML(pt.ctaBtn)}</a>
+    </section>
+    <nav class="project-prev-next" aria-label="Navigation entre projets">
+      <a class="prev" href="/design/projects/${prevProject.id}/">
+        <span>← ${escapeHTML(pt.prev)}</span>
+        <strong>${escapeHTML(prevProject.title[language].split(" — ")[0])}</strong>
+      </a>
+      <a class="next" href="/design/projects/${nextProject.id}/">
+        <span>${escapeHTML(pt.next)} →</span>
+        <strong>${escapeHTML(nextProject.title[language].split(" — ")[0])}</strong>
+      </a>
+    </nav>`;
+
   document.querySelectorAll("[data-lightbox]").forEach((button) => button.addEventListener("click", () => openImage(button.dataset.lightbox, button.dataset.caption)));
-  const copyBtn = document.querySelector("[data-copy-link]");
-  if (copyBtn) {
+  if (copyBtn && !copyBtn.dataset.bound) {
+    copyBtn.dataset.bound = "1";
     copyBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(window.location.href);
-        copyBtn.textContent = language === "fr" ? "Lien copié ✓" : language === "it" ? "Link copiato ✓" : "Link copied ✓";
-        setTimeout(() => { copyBtn.textContent = language === "fr" ? "Copier le lien" : language === "it" ? "Copia link" : "Copy link"; }, 2000);
+        const cur = projectPageCopy[language] || projectPageCopy.fr;
+        copyBtn.textContent = cur.copied;
+        setTimeout(() => { copyBtn.textContent = (projectPageCopy[language] || projectPageCopy.fr).copy; }, 2000);
       } catch {}
     });
   }
